@@ -1,0 +1,22 @@
+# Nmap 7.95 scan initiated Mon Jan 12 11:37:14 2026 as: /usr/lib/nmap/nmap --privileged -p- -T5 -oN metasploitable_nmap_scan.txt 192.168.56.102
+Warning: 192.168.56.102 giving up on port because retransmission cap hit (2).
+Nmap scan report for 192.168.56.102
+Host is up (0.069s latency).
+Not shown: 65521 filtered tcp ports (no-response)
+PORT      STATE  SERVICE
+21/tcp    open   ftp
+22/tcp    open   ssh
+23/tcp    open   telnet
+25/tcp    open   smtp
+53/tcp    open   domain
+80/tcp    open   http
+111/tcp   open   rpcbind
+139/tcp   open   netbios-ssn
+445/tcp   open   microsoft-ds
+3306/tcp  open   mysql
+3632/tcp  open   distccd
+5432/tcp  open   postgresql
+5900/tcp  open   vnc
+53771/tcp closed unknown
+
+# Nmap done at Mon Jan 12 11:43:48 2026 -- 1 IP address (1 host up) scanned in 394.24 seconds
